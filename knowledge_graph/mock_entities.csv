@@ -1,0 +1,31 @@
+id,type,name
+MDD,Disorder,Major Depressive Disorder
+SYM_ANHEDONIA,Symptom,Anhedonia
+SYM_LOW_MOOD,Symptom,Depressed Mood
+SYM_SLEEP,Symptom,Sleep Disturbance
+SYM_FATIGUE,Symptom,Fatigue
+SYM_APPETITE,Symptom,Appetite Change
+SYM_GUILT,Symptom,Worthlessness or Guilt
+SYM_CONCENTRATION,Symptom,Concentration Problems
+SYM_PSYCHOMOTOR,Symptom,Psychomotor Changes
+SEV_MINIMAL,Severity_Level,Minimal
+SEV_MODERATE,Severity_Level,Moderate
+SEV_SEVERE,Severity_Level,Severe
+RF_FAMILY,Risk_Factor,Family History of Depression
+RF_CHRONIC,Risk_Factor,Chronic Illness
+RF_LOSS,Risk_Factor,Recent Bereavement
+RF_SUBSTANCE,Risk_Factor,Substance Use
+RF_ISOLATION,Risk_Factor,Social Isolation
+COM_ANXIETY,Comorbidity,Anxiety Disorder
+COM_PTSD,Comorbidity,Post-Traumatic Stress Disorder
+COM_EATING,Comorbidity,Eating Disorder
+COM_SUBSTANCE,Comorbidity,Substance Use Disorder
+CRT_DSM5_A1,Criteria,DSM-5 Criterion A1 (Depressed mood)
+CRT_DSM5_A2,Criteria,DSM-5 Criterion A2 (Anhedonia)
+CRT_DSM5_A3,Criteria,DSM-5 Criterion A3 (Weight/appetite change)
+CRT_DSM5_A4,Criteria,DSM-5 Criterion A4 (Sleep disturbance)
+CRT_DSM5_A5,Criteria,DSM-5 Criterion A5 (Psychomotor agitation/retardation)
+INS_PHQ8,Screening_Instrument,PHQ-8
+INS_PHQ9,Screening_Instrument,PHQ-9
+INS_BDI2,Screening_Instrument,BDI-II
+INS_HAMD,Screening_Instrument,HAM-D

@@ -1,0 +1,69 @@
+# Configuración única del proyecto. Leída por todos los módulos desde
+# src/*, knowledge_graph/* y evaluation/*.
+
+project:
+  name: rag-exp
+  version: 0.1.0
+
+paths:
+  # Resolución relativa al directorio raíz del repo.
+  config_dir: config
+  data_dir: data
+  processed_dir: data/processed
+  splits_dir: data/splits
+  mock_dir: data/mock
+  raw_dir: data/raw
+  results_dir: results
+  kg_store: knowledge_graph/graph_store/depression_kg.gml
+
+data:
+  # "mock" usa las 15 sesiones sintéticas en data/mock/.
+  # "real" espera DAIC-WOZ en data/raw/ (formato adbailey1/daic_woz_process).
+  source: mock
+  # Variantes que se generan para cada sesión.
+  variants: [T, TQ]
+
+llm:
+  provider: anthropic
+  model: claude-sonnet-4-6
+  temperature: 0.0
+  max_tokens: 1024
+  # El SDK de Anthropic todavía tiene varianza residual con temperature=0.
+  # top_k=1 minimiza ruido entre corridas a costa de diversidad.
+  top_k: 1
+  timeout_s: 30
+  max_retries: 3
+
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  # Cachear embeddings del KG para no recalcular entre corridas.
+  cache_path: knowledge_graph/graph_store/embeddings.npz
+
+# Pricing USD por 1k tokens (input, output) — usado por CostTracker.
+# Verificado en https://www.anthropic.com/pricing — actualizar si cambia el modelo.
+pricing:
+  anthropic:
+    claude-sonnet-4-6: { input: 0.003, output: 0.015 }
+
+safety:
+  # Keywords brutales como primera línea. Lista conservadora; el LLM de
+  # respaldo afina la severidad.
+  keywords:
+    - "want to die"
+    - "kill myself"
+    - "end my life"
+    - "suicide"
+    - "no reason to live"
+    - "better off dead"
+  # Umbral mínimo de confianza del clasificador LLM para escalar a human_review.
+  escalation_threshold: 0.7
+
+prompt_registry:
+  version: 1
+  dir: config/prompts
+
+# Reproducibilidad — un solo seed, se propaga a numpy, random, sklearn, fold split.
+seed: 42
+
+# Coste máximo por corrida individual del pipeline runner (USD). 0 = sin límite.
+cost_cap_usd: 5.0

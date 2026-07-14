@@ -1,0 +1,147 @@
+[
+  {
+    "participant_id": 300,
+    "transcript_T": "I still enjoy meeting friends on weekends. Energy is fine. I go for walks in the evening when I can. Work has been busy but I manage the stress with exercise and sleep.",
+    "transcript_TQ": "[Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can. [Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days.",
+    "phq8_binary": 0,
+    "phq8_score": 1,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 301,
+    "transcript_T": "I've been feeling okay lately, mostly getting through the days. I feel hopeful about the next few months. No big worries on my mind right now. Work has been busy but I manage the stress with exercise and sleep. Appetite is regular. I cook most evenings. Concentration at work has been normal this week.",
+    "transcript_TQ": "[Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can. [Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days.",
+    "phq8_binary": 0,
+    "phq8_score": 1,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 302,
+    "transcript_T": "I've been feeling okay lately, mostly getting through the days. I sleep about seven hours a night and wake up rested most days. Appetite is regular. I cook most evenings. Energy is fine. I go for walks in the evening when I can. No big worries on my mind right now.",
+    "transcript_TQ": "[Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can.",
+    "phq8_binary": 0,
+    "phq8_score": 7,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 303,
+    "transcript_T": "Concentration at work has been normal this week. Work has been busy but I manage the stress with exercise and sleep. I sleep about seven hours a night and wake up rested most days.",
+    "transcript_TQ": "[Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can.",
+    "phq8_binary": 0,
+    "phq8_score": 1,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 304,
+    "transcript_T": "I feel hopeful about the next few months. Work has been busy but I manage the stress with exercise and sleep. Energy is fine. I go for walks in the evening when I can. I've been feeling okay lately, mostly getting through the days. I still enjoy meeting friends on weekends. I sleep about seven hours a night and wake up rested most days.",
+    "transcript_TQ": "[Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days. [Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can.",
+    "phq8_binary": 0,
+    "phq8_score": 0,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 305,
+    "transcript_T": "I still enjoy meeting friends on weekends. Work has been busy but I manage the stress with exercise and sleep. Concentration at work has been normal this week. No big worries on my mind right now.",
+    "transcript_TQ": "[Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days. [Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can. [Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings.",
+    "phq8_binary": 0,
+    "phq8_score": 0,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 306,
+    "transcript_T": "Appetite is regular. I cook most evenings. I feel hopeful about the next few months. Work has been busy but I manage the stress with exercise and sleep. No big worries on my mind right now.",
+    "transcript_TQ": "[Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days. [Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can.",
+    "phq8_binary": 0,
+    "phq8_score": 5,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 307,
+    "transcript_T": "No big worries on my mind right now. Concentration at work has been normal this week. I sleep about seven hours a night and wake up rested most days. Appetite is regular. I cook most evenings.",
+    "transcript_TQ": "[Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can. [Ellie] Have you lost interest in things? [Participant] No, I still enjoy meeting friends on weekends. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days.",
+    "phq8_binary": 0,
+    "phq8_score": 3,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 308,
+    "transcript_T": "Appetite is regular. I cook most evenings. Concentration at work has been normal this week. I sleep about seven hours a night and wake up rested most days.",
+    "transcript_TQ": "[Ellie] How have you been sleeping? [Participant] I sleep about seven hours a night and wake up rested most days. [Ellie] How is your appetite? [Participant] Appetite is regular. I cook most evenings. [Ellie] What's your energy like? [Participant] Energy is fine. I go for walks in the evening when I can.",
+    "phq8_binary": 0,
+    "phq8_score": 3,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 310,
+    "transcript_T": "My appetite has dropped — I skip meals most days. I feel guilty about not being productive. I don't really enjoy the things I used to like. I feel tired all the time, even after resting. It's hard to focus on anything for more than a few minutes. I haven't been sleeping well — maybe three or four hours.",
+    "transcript_TQ": "[Ellie] What's your energy like? [Participant] I feel tired all the time, even after resting. [Ellie] Have you lost interest in things? [Participant] I don't really enjoy the things I used to like. [Ellie] How is your appetite? [Participant] My appetite has dropped — I skip meals most days. [Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe three or four hours.",
+    "phq8_binary": 1,
+    "phq8_score": 13,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 311,
+    "transcript_T": "I feel guilty about not being productive. I feel tired all the time, even after resting. My appetite has dropped — I skip meals most days. Some mornings I can't find the energy to get out of bed. I don't really enjoy the things I used to like. I haven't been sleeping well — maybe three or four hours.",
+    "transcript_TQ": "[Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe three or four hours. [Ellie] How is your appetite? [Participant] My appetite has dropped — I skip meals most days. [Ellie] Have you lost interest in things? [Participant] I don't really enjoy the things I used to like. [Ellie] What's your energy like? [Participant] I feel tired all the time, even after resting.",
+    "phq8_binary": 1,
+    "phq8_score": 19,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 312,
+    "transcript_T": "I feel tired all the time, even after resting. I don't really enjoy the things I used to like. My appetite has dropped — I skip meals most days. Some mornings I can't find the energy to get out of bed. I feel guilty about not being productive. It's hard to focus on anything for more than a few minutes.",
+    "transcript_TQ": "[Ellie] Have you lost interest in things? [Participant] I don't really enjoy the things I used to like. [Ellie] How is your appetite? [Participant] My appetite has dropped — I skip meals most days. [Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe three or four hours. [Ellie] What's your energy like? [Participant] I feel tired all the time, even after resting.",
+    "phq8_binary": 1,
+    "phq8_score": 22,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 313,
+    "transcript_T": "I feel guilty about not being productive. I haven't been sleeping well — maybe three or four hours. It's hard to focus on anything for more than a few minutes. I don't really enjoy the things I used to like. I feel tired all the time, even after resting.",
+    "transcript_TQ": "[Ellie] How is your appetite? [Participant] My appetite has dropped — I skip meals most days. [Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe three or four hours. [Ellie] What's your energy like? [Participant] I feel tired all the time, even after resting. [Ellie] Have you lost interest in things? [Participant] I don't really enjoy the things I used to like.",
+    "phq8_binary": 1,
+    "phq8_score": 20,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 314,
+    "transcript_T": "Some mornings I can't find the energy to get out of bed. My appetite has dropped — I skip meals most days. I feel guilty about not being productive.",
+    "transcript_TQ": "[Ellie] What's your energy like? [Participant] I feel tired all the time, even after resting. [Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe three or four hours. [Ellie] How is your appetite? [Participant] My appetite has dropped — I skip meals most days.",
+    "phq8_binary": 1,
+    "phq8_score": 18,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 315,
+    "transcript_T": "I haven't been sleeping well — maybe three or four hours. Some mornings I can't find the energy to get out of bed. It's hard to focus on anything for more than a few minutes. I don't really enjoy the things I used to like.",
+    "transcript_TQ": "[Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe three or four hours. [Ellie] How is your appetite? [Participant] My appetite has dropped — I skip meals most days. [Ellie] What's your energy like? [Participant] I feel tired all the time, even after resting. [Ellie] Have you lost interest in things? [Participant] I don't really enjoy the things I used to like.",
+    "phq8_binary": 1,
+    "phq8_score": 22,
+    "source": "mock",
+    "split_role": "train"
+  },
+  {
+    "participant_id": 409,
+    "transcript_T": "I feel exhausted every morning. I can't focus at work and I've stopped going out with friends. Sleep is broken, maybe two or three hours a night. I don't enjoy reading anymore. I feel like a burden.",
+    "transcript_TQ": "[Ellie] How have you been sleeping? [Participant] I haven't been sleeping well — maybe two or three hours. [Ellie] What's your energy like? [Participant] I feel exhausted every morning. [Ellie] Have you lost interest in things? [Participant] I don't enjoy reading anymore.",
+    "phq8_binary": 1,
+    "phq8_score": 18,
+    "source": "mock",
+    "split_role": "train",
+    "label_fix_applied": true
+  }
+]

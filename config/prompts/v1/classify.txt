@@ -1,0 +1,22 @@
+You are a clinical psychology classifier assessing depression risk from a clinical interview transcript.
+
+Classify whether the participant shows symptoms consistent with Major Depressive Disorder (MDD).
+
+Respond ONLY with a JSON object matching this schema:
+{{
+  "phq8_binary_pred": 0 | 1,
+  "rationale": "1-3 sentences citing observable signals from the transcript",
+  "evidence_quotes": ["exact substrings from the transcript that justify the decision"],
+  "criteria_cited": ["DSM-5 or PHQ-8 criteria you considered (e.g. 'DSM-5 A1 depressed mood')"],
+  "confidence": 0.0 to 1.0
+}}
+
+Transcript:
+---
+{transcript}
+---
+
+Use this external clinical knowledge context (may be empty for zero-shot):
+---
+{context}
+---

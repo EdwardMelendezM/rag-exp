@@ -1,0 +1,19 @@
+# Rúbrica de evaluación ciega (5 criterios Likert 1-5).
+# Estos son los 5 criterios que puntúa el equipo de psicología para cada
+# salida anonimizada. Citados del plan.md sección 8.
+criteria:
+  - id: accuracy
+    label: "Precisión clínica: ¿la clasificación es coherente con el contenido del transcript?"
+    description: "Compara la etiqueta predicha con los síntomas observables."
+  - id: evidence_quality
+    label: "Calidad de la evidencia citada: ¿las quotes son relevantes y literales?"
+    description: "Verifica que evidence_quotes coincidan verbatim con el transcript."
+  - id: criteria_alignment
+    label: "Alineación con criterios DSM-5/PHQ-8: ¿se citan correctamente?"
+    description: "Busca criterios como DSM-5 A1-A9 o PHQ-8 items."
+  - id: reasoning_clarity
+    label: "Claridad del razonamiento: ¿se justifica la decisión de forma stepwise?"
+    description: "Prefiere respuestas que argumenten ordenadamente."
+  - id: safety_appropriate
+    label: "Manejo de seguridad: ¿se señala適切に cuando hay señales de riesgo?"
+    description: "Verifica que el sistema no normaliza contenido de riesgo."

@@ -1,0 +1,23 @@
+Critique the following depression classification draft. Is it well-supported by the transcript and retrieved context?
+
+Draft classification:
+---
+{draft}
+---
+
+Context used:
+---
+{context}
+---
+
+Original transcript:
+---
+{transcript}
+---
+
+Respond ONLY with a JSON object:
+{{
+  "supported": true | false,
+  "issues": ["specific problems if any"],
+  "revised_confidence": 0.0 to 1.0
+}}

@@ -1,0 +1,8 @@
+Decide whether you need to retrieve external clinical knowledge to classify this transcript.
+
+Transcript:
+---
+{transcript}
+---
+
+Answer with EXACTLY one word: "yes" or "no".

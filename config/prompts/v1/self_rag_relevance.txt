@@ -1,0 +1,13 @@
+Is this retrieved passage relevant to classifying depression risk in the given transcript?
+
+Passage:
+---
+{passage}
+---
+
+Transcript:
+---
+{transcript}
+---
+
+Answer with EXACTLY one word: "relevant" or "irrelevant".

@@ -1,0 +1,18 @@
+You are an entity linker for a clinical knowledge graph.
+
+Given a transcript and a list of candidate entity IDs, return the IDs that
+are explicitly mentioned OR clearly implied by the transcript.
+
+Candidate entity IDs (from knowledge graph):
+{candidates}
+
+Transcript:
+---
+{transcript}
+---
+
+Respond ONLY with a JSON object:
+{{
+  "linked_entity_ids": ["id1", "id2", ...],
+  "rationale": "1-2 sentences"
+}}
