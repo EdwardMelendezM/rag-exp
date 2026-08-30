@@ -1,0 +1,6 @@
+Python 3.10.21
+Creating venv with python3.10
+>>> Installing...
+.venv/bin/pip install --upgrade pip
+.venv/bin/pip install -e ".[dev,ui,eval]"
+>>> Install finished !

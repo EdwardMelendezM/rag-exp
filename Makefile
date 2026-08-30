@@ -9,13 +9,9 @@ RUFF := $(VENV)/bin/ruff
 MYPY := $(VENV)/bin/mypy
 PYTEST := $(VENV)/bin/pytest
 
-venv:
-	@if [ ! -d "$(VENV)" ]; then \
-		echo "Creating venv with $(PYTHON)"; \
-		$(PYTHON) -m venv $(VENV); \
-	else \
-		echo "$(VENV) already exists. Delete it to recreate."; \
-	fi
+.venv:
+	@echo "Creating venv with $(PYTHON)"
+	@$(PYTHON) -m venv $(VENV)
 
 check-python:
 	@command -v $(PYTHON) >/dev/null 2>&1 || { \
@@ -38,7 +34,7 @@ help:
 	@echo "  run-matrix   Lanza la matriz 5x2x5 con coste cap"
 	@echo "  clean        Limpia caches y artefactos generados"
 
-install: check-python venv
+install: check-python .venv
 	@echo '>>> Installing...'
 	@echo '$(PIP) install --upgrade pip'
 	@echo '$(PIP) install -e ".[dev,ui,eval]"'
