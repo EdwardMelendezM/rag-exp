@@ -39,8 +39,10 @@ help:
 	@echo "  clean        Limpia caches y artefactos generados"
 
 install: check-python venv
-	$(PIP) install --upgrade pip
-	$(PIP) install -e ".[dev,ui,eval]"
+	@echo '>>> Installing...'
+	@echo '$(PIP) install --upgrade pip'
+	@echo '$(PIP) install -e ".[dev,ui,eval]"'
+	@echo '>>> Install finished !'
 
 lint:
 	$(RUFF) check src knowledge_graph evaluation tests scripts
