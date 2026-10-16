@@ -34,7 +34,7 @@ help:
 	@echo "  run-matrix   Lanza la matriz 5x2x5 con coste cap"
 	@echo "  clean        Limpia caches y artefactos generados"
 
-install: check-python .venv
+install: check-python $(VENV)
 	$(PIP) install --upgrade pip
 	$(PIP) install -e ".[dev,ui,eval]"
 
