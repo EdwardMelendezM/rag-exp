@@ -9,9 +9,9 @@ RUFF := $(VENV)/bin/ruff
 MYPY := $(VENV)/bin/mypy
 PYTEST := $(VENV)/bin/pytest
 
-.venv:
+$(VENV):
 	@echo "Creating venv with $(PYTHON)"
-	@$(PYTHON) -m venv $(VENV)
+	@$(PYTHON) -m venv $@
 
 check-python:
 	@command -v $(PYTHON) >/dev/null 2>&1 || { \
